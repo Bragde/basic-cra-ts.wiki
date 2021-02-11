@@ -14,9 +14,13 @@
 > * eslint-config-prettier: Disables ESLint rules that might conflict with prettier
 > * eslint-plugin-prettier: Runs prettier as an ESLint rule
 * Add `.prettierrc` file to configure prettier
+### Add scripts to run eslint
+* Add scripts to `package.json`
+* `"lint": "eslint src/**/*.ts{,x}"`
+* `"lint:fix": "eslint --fix src/**/*.ts{,x}"`
 ### Automatically fix code
-* Add configuration to settings.json
-` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
+* Add configuration to `settings.json`
+* ` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
 ### Add eslint and prettier to vs code editor
 * Install the eslint and prettier VS Code extensions using the extensions panel
 ### Debugging in the editor
