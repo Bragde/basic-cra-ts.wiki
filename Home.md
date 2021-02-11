@@ -19,7 +19,7 @@
 ` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
 ### Debugging in the editor
 * Information coming...
-## React app infrastructure and styling
+## React app Infrastructure and Styling
 ### Http clients
 * Information coming...
 ### Routing
