@@ -2,7 +2,7 @@
 ### Installing react with typescript
 * `yarn create react-app my-app --template typescript`
 > * creates a react project including eslint (the core eslint linting library) and typescript
-### Setting up eslint for typescript
+### Setting up eslint
 * `yarn add @typescript-eslint/parser @typescript-eslint/eslint-plugin --dev`
 > * @typescript-eslint/parser: The parser that will allow ESLint to lint TypeScript code
 > * @typescript-eslint/eslint-plugin: A plugin that contains a bunch of ESLint rules that are
