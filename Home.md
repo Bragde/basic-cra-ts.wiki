@@ -1,4 +1,4 @@
-## Setting up React with Typescript, ESLint and Prettier
+## Setting up React app with Typescript, ESLint, Prettier and Debugging
 ### Installing react with typescript
 * `yarn create react-app my-app --template typescript`
 > * creates a react project including eslint (the core eslint linting library) and typescript
@@ -19,9 +19,12 @@
 ` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
 ### Debugging in the editor
 * Information coming...
-### Semantic-ui-react
+## React app infrastructure and styling
+### Http clients
 * Information coming...
 ### Routing
 * Information coming...
-### Http clients
+### Context
+* Information coming...
+### Semantic-ui-react
 * Information coming...
