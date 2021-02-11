@@ -17,8 +17,11 @@
 ### Automatically fix code
 * Add configuration to settings.json
 ` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
+### Add eslint and prettier to vs code editor
+* Install the eslint and prettier VS Code extensions using the extensions panel
 ### Debugging in the editor
 * Information coming...
+
 ## React app Infrastructure and Styling
 ### Http clients
 * Information coming...
