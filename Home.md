@@ -7,7 +7,7 @@
 > * @typescript-eslint/parser: The parser that will allow ESLint to lint TypeScript code
 > * @typescript-eslint/eslint-plugin: A plugin that contains a bunch of ESLint rules that are
 * Add `.eslintrc` file to configure eslint
-* `yarn add eslint-plugin-react --dev`
+* `yarn add eslint-plugin-react eslint-plugin-react-hooks --dev`
 ### Installing prettier
 * `yarn add prettier eslint-config-prettier eslint-plugin-prettier --dev`
 > * prettier: The core prettier library
