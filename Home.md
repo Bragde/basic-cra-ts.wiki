@@ -1,0 +1,21 @@
+## Setting up React with Typescript, ESLint and Prettier
+### Installing react with typescript
+* `yarn create react-app my-app --template typescript`
+> * creates a react project including eslint (the core eslint linting library) and typescript
+### Setting up eslint for typescript
+* `yarn add @typescript-eslint/parser @typescript-eslint/eslint-plugin --dev`
+> * @typescript-eslint/parser: The parser that will allow ESLint to lint TypeScript code
+> * @typescript-eslint/eslint-plugin: A plugin that contains a bunch of ESLint rules that are
+* Add `.eslintrc` file to configure eslint
+* `yarn add eslint-plugin-react --dev`
+### Installing prettier
+* `yarn add prettier eslint-config-prettier eslint-plugin-prettier --dev`
+> * prettier: The core prettier library
+> * eslint-config-prettier: Disables ESLint rules that might conflict with prettier
+> * eslint-plugin-prettier: Runs prettier as an ESLint rule
+* Add `.prettierrc` file to configure prettier
+### Automatically fix code
+* Add configuration to settings.json
+` "editor.codeActionsOnSave": {"source.fixAll.eslint": true}`
+### Debugging in the editor
+* Information coming...
