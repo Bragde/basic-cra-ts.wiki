@@ -1,4 +1,3 @@
-## Setting up React app with Typescript, ESLint, Prettier and Debugging
 ### Installing react with typescript
 * `yarn create react-app my-app --template typescript`
 > * creates a react project including eslint (the core eslint linting library) and typescript
