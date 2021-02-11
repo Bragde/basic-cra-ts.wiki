@@ -25,6 +25,10 @@
 * Install the eslint and prettier VS Code extensions using the extensions panel
 ### Debugging in the editor
 * Information coming...
+### Additional linting rules
+* Information coming...
+### Additional formatting rules
+* Information coming...
 
 ## React app Infrastructure and Styling
 ### Http clients
