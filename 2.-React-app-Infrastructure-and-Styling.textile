@@ -9,8 +9,8 @@
 ### Testing
 * Write tests using the default jest library that comes with create-react-app
 * To use Jest, other than the preinstalled packages that came with create react app, I have also installed the following packages: 
-* * `jest jest-cli`
-* * `ts-jest` `react-test-renderer`
+* * `jest jest-cli react-test-renderer`
+* * `ts-jest` ``
 * Add `jest.config.js` file
 <pre><code>module.export = {
     roots: ['<rootDir>/src'],
@@ -36,6 +36,15 @@
 <pre><code>import "@testing-library/jest-dom/extend-expect";</code></pre>
 * Add react-test-renderer for rendering snapshots.
 > `yarn add --dev react-test-renderer`
+* To use Babel, install required dependencies via yarn:
+<pre><code>yarn add --dev babel-jest @babel/core @babel/preset-env @babel/preset-typescript</code></pre>
+* * Add `.babelrc.js`
+<pre><code>module.exports = {
+  presets: [
+    ['@babel/preset-env', {targets: {node: 'current'}}],
++    '@babel/preset-typescript',
+  ],
+};</code></pre>
 * Modify package.json
 * Exclude from webpack
 * More information coming...
